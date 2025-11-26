@@ -27,7 +27,7 @@ function App() {
     <div className="App">
       <header className="App-header">
         <h1>Cinemate</h1>
-        <p>Sinema Bilet Rezervasyon Sistemi</p>
+        <p>Cinema Ticket Reservation System</p>
       </header>
       <main>
         <MoviePicker

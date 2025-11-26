@@ -23,13 +23,13 @@ const Cinema = ({ activeMovie, selectedSeats, onSeatsClick }) => {
       </div>
       <div className="legend">
         <div className="legend-item">
-          <span className="seat"></span>Boş
+          <span className="seat"></span>Empty
         </div>
         <div className="legend-item">
-          <span className="seat selected"></span>Seçili
+          <span className="seat selected"></span>Selected
         </div>
         <div className="legend-item">
-          <span className="seat occupied"></span>Dolu
+          <span className="seat occupied"></span>Occupied
         </div>
       </div>
     </div>

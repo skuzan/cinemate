@@ -3,7 +3,7 @@
 const MoviePicker = ({ movies, activeMovie, setActiveMovie }) => {
   return (
     <div className="movie-picker">
-      <h2>Film Seçiniz</h2>
+      <h2>Select a Movie</h2>
       <div className="movie-list">
         {movies.map((movie) => (
           <button key={movie.id} 
