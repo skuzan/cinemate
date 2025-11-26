@@ -82,6 +82,51 @@ code {
   letter-spacing: 2px;
 }
 
+.screen-dune {
+  background-image: url(/public/images/dune.jpg);
+  height: 320px;
+  width: 100%;
+  margin: 15px 0;
+  transform: rotateX(-45deg);
+  box-shadow: 0 3px 10px rgba(255, 255, 255, 0.7);
+  color: #242333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.screen-matrix {
+  background-image: url(/public/images/matrix.jpg);
+  height: 320px;
+  width: 100%;
+  margin: 15px 0;
+  transform: rotateX(-45deg);
+  box-shadow: 0 3px 10px rgba(255, 255, 255, 0.7);
+  color: #242333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.screen-interstellar {
+  background-image: url(/public/images/interstellar.jpg);
+  height: 320px;
+  width: 100%;
+  margin: 15px 0;
+  transform: rotateX(-45deg);
+  box-shadow: 0 3px 10px rgba(255, 255, 255, 0.7);
+  color: #242333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+
 .cinema-grid {
   display: grid;
   grid-template-columns: repeat(8, 1fr); /* 8 sütunlu grid */

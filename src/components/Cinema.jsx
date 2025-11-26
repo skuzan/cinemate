@@ -1,7 +1,11 @@
 const Cinema = ({ activeMovie, selectedSeats, onSeatsClick }) => {
   return (
     <div className="cinema">
-      <div className="screen">{activeMovie.title}</div>
+      <div
+        className={`screen screen-${activeMovie.title.toLowerCase()}`}
+      >
+        {activeMovie.title}
+      </div>
       <div className="cinema-grid">
         {Array.from({ length: 64 }).map((_, index) => {
           const seatId = index + 1;
